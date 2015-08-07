@@ -1,3 +1,8 @@
+## Data Tools
+
+- SQL Integration
+- CSV Integration
+
 ## Stats Tools
 
 - Summarize (mean, mode, standard dev, variation, etc.)
@@ -9,3 +14,4 @@
 - Discriminant Analysis
 - Logistical Regression
 - Classification Tree
+- Association Rules
