@@ -15,7 +15,7 @@ Internal label: `linear`
 
 ###Returned Data
 
-**Summary table:** `summary`
+**ANOVA summary table:** `anova`
 
 _Returns one row per test_
 
