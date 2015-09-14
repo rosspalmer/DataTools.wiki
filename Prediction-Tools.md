@@ -95,6 +95,7 @@ _Returns number of rows equal to number of data rows per test_
 
 - Automatically convert a categorical column to a set of binary columns
 - Add Variance Inflation Factor (VIF) test
+- Output plots for checking assumptions
 
 ##Logistic Regression
 
