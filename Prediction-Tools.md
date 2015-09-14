@@ -91,6 +91,11 @@ _Returns number of rows equal to number of data rows per test_
 - `score(params)`
      - **Description:** Score vector of model. The gradient of logL with respect to each parameter
 
+###Future Features
+
+- Automatically convert a categorical column to a set of binary columns
+- Add Variance Inflation Factor (VIF) test
+
 ##Logistic Regression
 
 ##K-Nearest Neighbour
