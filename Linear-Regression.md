@@ -1,10 +1,8 @@
-##Linear Regression
-
 Python package: [statsmodels.regression.linear_model.OLS](http://statsmodels.sourceforge.net/stable/generated/statsmodels.regression.linear_model.OLS.html#statsmodels.regression.linear_model.OLS)
 
 Internal label: `linear`
 
-###Inputs
+##Inputs
 
 `linear(data_name, x_col, y_col, alpha=0.05, display=False)`
 
@@ -13,7 +11,7 @@ Internal label: `linear`
 - `y_col`: single header name for dependent variables in external dataset
 - `alpha`: alpha value used for calculating confidence intervals
 
-###Returned Data
+##Returned Data
 
 **ANOVA summary table:** `anova`
 
@@ -50,7 +48,7 @@ _Returns number of rows equal to number of data rows per test_
 - y (dependent) data column
 - `prediction`: fitted model prediction of y value given x inputs
 
-###Unused methods/parameters
+##Unused methods/parameters
 
 - `hasconst`
      - **Method:** Base class
@@ -91,13 +89,10 @@ _Returns number of rows equal to number of data rows per test_
 - `score(params)`
      - **Description:** Score vector of model. The gradient of logL with respect to each parameter
 
-###Future Features
+##Future Features
 
 - Automatically convert a categorical column to a set of binary columns
 - Add Variance Inflation Factor (VIF) test
 - Output plots for checking assumptions
 
-##Logistic Regression
-
-##K-Nearest Neighbour
 
