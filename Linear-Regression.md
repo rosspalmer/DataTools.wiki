@@ -17,7 +17,7 @@ Internal label: `linear`
 
 _Returns one row per test_
 
-- `test_id`: test identification number
+- `model_id`: test identification number
 - `n_var`: total number of independent variables
 - `n_obs`: total number of observations
 - `r_squared`: R-squared value
@@ -29,7 +29,7 @@ _Returns one row per test_
 
 _Returns number of rows equal to number of independent variables per test_
 
-- `test_id`: test identification number
+- `model_id`: test identification number
 - `name`: independent variable name
 - `coeff`: coefficient value for variable in fitted model
 - `std_err`: standard error for variable
@@ -43,7 +43,7 @@ _Returns number of rows equal to number of independent variables per test_
 
 _Returns number of rows equal to number of data rows per test_
 
-- `test_id`: test identification number
+- `model_id`: test identification number
 - x (independent) data columns
 - y (dependent) data column
 - `prediction`: fitted model prediction of y value given x inputs
