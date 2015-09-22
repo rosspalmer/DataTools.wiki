@@ -1,3 +1,5 @@
+##StatsModels
+
 ###Ordinary Least Squares Regression
 Used by `linear`
 
